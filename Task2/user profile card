@@ -1,0 +1,3 @@
+mkdir user-profile-card-generator
+cd user-profile-card-generator
+npm init -y
